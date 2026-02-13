@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>WIENTA STUDIO | Global Item Wiper</title>
+</head>
+<body>
+    <div id="container" style="display:none;">
+        <div class="sidebar">
+            <div class="logo">WIENTA<span>STUDIO</span></div>
+            <div class="version-label">GLOBAL WIPER SYSTEM V2.4</div>
+            
+            <nav style="display: flex; flex-direction: column; gap: 10px;">
+                <button class="nav-btn active" onclick="showTab('create', this)">EŞYA SİL</button>
+                <button class="nav-btn" onclick="showTab('logs', this)">BİLGİLENDİRME</button>
+            </nav>
+
+            <button id="close-btn">SİSTEMDEN AYRIL</button>
+        </div>
+
+        <div class="main-content">
+            <div id="create-section" class="tab-content active">
+                <h1>GLOBAL EŞYA TEMİZLEYİCİ</h1>
+                <p>Yazdığınız eşya tüm oyunculardan ve OX depolarından kalıcı olarak silinir.</p>
+                
+                <div class="input-group">
+                    <label>EŞYA / SİLAH KODU (ITEM NAME)</label>
+                    <input type="text" id="item-name" placeholder="Örn: weapon_browning veya water">
+                    
+                    <div class="warning-box">
+                        <p><strong>UYARI:</strong> Bu işlem geri alınamaz! <strong>OX Inventory</strong> tablosundaki tüm veriler taranacaktır.</p>
+                    </div>
+                </div>
+                
+                <button id="wipe-btn" class="primary-btn">TÜM SUNUCUDAN TEMİZLE</button>
+            </div>
+
+            <div id="logs-section" class="tab-content">
+                <h1>NASIL KULLANILIR?</h1>
+                <p>Sistemin sağlıklı çalışması için aşağıdaki adımları takip edin.</p>
+                
+                <div class="log-item border-admin">
+                    <p><strong>1.</strong> Silmek istediğiniz itemın teknik adını (spawn kodunu) yazın.</p>
+                </div>
+                <div class="log-item border-take">
+                    <p><strong>2.</strong> Silahları silmek için "WEAPON_PISTOL" gibi tam büyük harf kodlarını kullanın.</p>
+                </div>
+                <div class="log-item border-put">
+                    <p><strong>3.</strong> İşlem başladığında veritabanı boyutuna göre kısa süreli gecikmeler yaşanabilir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
